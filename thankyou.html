@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Thank You — Agrawal Clinic</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: linear-gradient(135deg, #0a2540 0%, #0d3d6e 60%, #0e7c7b 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 50px 40px;
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+}
+.check {
+  width: 80px; height: 80px;
+  background: #e8f7f7;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 24px;
+  border: 3px solid #0e7c7b;
+}
+.check svg { width: 40px; height: 40px; }
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #0a2540;
+  margin-bottom: 12px;
+}
+p { color: #64748b; line-height: 1.7; margin-bottom: 10px; font-size: 0.95rem; }
+.highlight {
+  background: #e8f7f7;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 20px 0;
+  color: #0e7c7b;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.btns { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+.btn-call {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  background: #0e7c7b; color: white;
+  padding: 14px; border-radius: 10px;
+  text-decoration: none; font-weight: 700; font-size: 0.95rem;
+  transition: background 0.2s;
+}
+.btn-call:hover { background: #12a09e; }
+.btn-wa {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  background: #25d366; color: white;
+  padding: 14px; border-radius: 10px;
+  text-decoration: none; font-weight: 700; font-size: 0.95rem;
+}
+.btn-home {
+  display: flex; align-items: center; justify-content: center;
+  color: #64748b; text-decoration: none;
+  font-size: 0.88rem; margin-top: 8px;
+  transition: color 0.2s;
+}
+.btn-home:hover { color: #0a2540; }
+.brand { margin-top: 30px; font-size: 0.75rem; color: #94a3b8; }
+.brand a { color: #0e7c7b; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="check">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M5 13l4 4L19 7" stroke="#0e7c7b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <h1>Message Sent!</h1>
+  <p>Thank you for reaching out to <strong>Agrawal Clinic</strong>. Dr. Amit Agrawal's team has received your message.</p>
+  <div class="highlight">
+    We will call you back shortly to confirm your appointment.
+  </div>
+  <p>In the meantime, you can also reach us directly:</p>
+  <div class="btns">
+    <a href="tel:08527312555" class="btn-call">📞 Call — 085273 12555</a>
+    <a href="https://wa.me/918527312555" class="btn-wa" target="_blank">💬 WhatsApp Us</a>
+    <a href="index.html" class="btn-home">← Back to Home</a>
+  </div>
+  <div class="brand">Website by <a href="https://visiblenow.in" target="_blank">VisibleNow</a></div>
+</div>
+</body>
+</html>

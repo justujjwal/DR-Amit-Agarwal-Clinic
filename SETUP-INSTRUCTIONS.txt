@@ -1,0 +1,97 @@
+================================================
+  AGRAWAL CLINIC WEBSITE — SETUP GUIDE
+  Built by VisibleNow | visiblenow.in
+================================================
+
+BEFORE UPLOADING — DO THESE 2 THINGS:
+=======================================
+
+STEP 1 — Edit contact.php
+--------------------------
+Open contact.php in any text editor (Notepad is fine)
+
+Change line 19:
+  define('GMAIL_ADDRESS', 'dramitagrawal@gmail.com');
+  → Replace with Dr. Amit's actual Gmail address
+
+Change line 20:
+  define('GMAIL_APP_PASSWORD', 'xxxx xxxx xxxx xxxx');
+  → Replace with Gmail App Password (see Step 2 below)
+
+Save the file.
+
+
+STEP 2 — Get Gmail App Password (2 minutes)
+--------------------------------------------
+Ask Dr. Amit to do this OR do it with him:
+
+1. Go to → myaccount.google.com
+2. Click "Security" in left menu
+3. Scroll to "2-Step Verification" → Turn it ON
+   (just follow the steps, takes 1 minute)
+4. Come back to Security page
+5. In the search bar type "App Passwords"
+6. Click App Passwords
+7. In the dropdown — Select app: Mail
+8. In device — Select: Other (Custom name)
+9. Type: "Clinic Website" → Click Generate
+10. Google shows a 16-character password like:
+    abcd efgh ijkl mnop
+11. Copy it exactly including spaces
+12. Paste it in contact.php line 20
+
+
+STEP 3 — Upload to Hostinger
+------------------------------
+1. Buy Hostinger Premium plan (₹249/month)
+   → Create account in Dr. Amit's email
+   → Get free .in domain included
+
+2. Login to hPanel (Hostinger dashboard)
+
+3. Click "File Manager"
+
+4. Open "public_html" folder
+
+5. Click "Upload" → Upload agrawal-clinic-website.zip
+
+6. Right click the ZIP → Extract
+
+7. Make sure these files are directly in public_html:
+   ✅ index.html
+   ✅ contact.php
+   ✅ thankyou.html
+   ✅ error.html
+   ✅ clinic.png
+   ✅ phpmailer/ (folder)
+
+8. Connect domain from hPanel → Domains section
+
+DONE! Website is live with full working backend ✅
+
+
+HOW IT WORKS AFTER UPLOAD:
+============================
+Patient fills appointment/contact form
+        ↓
+contact.php connects to Dr. Amit's Gmail
+        ↓
+Email sent directly to Dr. Amit's inbox
+        ↓
+Dr. Amit sees patient name + phone number
+        ↓
+Dr. Amit calls patient back to confirm
+        ✅
+
+Every form submission = one email to Dr. Amit
+Subject line shows patient name immediately
+So he knows at a glance without opening email
+
+
+NEED HELP?
+===========
+Contact VisibleNow:
+Website  : visiblenow.in
+Instagram: @visiblenow.in
+
+================================================
